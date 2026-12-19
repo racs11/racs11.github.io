@@ -4,4 +4,4 @@ permalink: /testdemo/
 title: "testdemo"
 ---
 
-<iframe src="/game/" title="ShipGameTest WebGL" allow="fullscreen" allowfullscreen></iframe>
+<iframe src="/game/?v=1920-uncompressed-2" title="ShipGameTest WebGL" allow="fullscreen" allowfullscreen></iframe>
